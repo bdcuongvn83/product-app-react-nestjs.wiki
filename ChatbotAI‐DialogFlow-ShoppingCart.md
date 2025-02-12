@@ -121,7 +121,8 @@ https://dev.mysql.com/downloads/installer/
 ## How to run
 1. Firstly, run backend.
 From cmd, move to folder backend
-npm run start:dev
+`npm run start:dev`
+
 (run option start:dev, help us when change source code, source code will aumatically be builded.
 (run with port 3001)
 2. Run ngrok
@@ -132,10 +133,10 @@ Copy Forwarding URL to fulfillment of your  chatbotAI .
 ![image](https://github.com/user-attachments/assets/e000613f-1e73-4c36-aa18-99b00459855a)
 
 3. Run frondend
-npm start
+`npm start`
 (run with port 3000)
 3. Open browser, run url:
-http://localhost:3000
+`http://localhost:3000`
 
 
 ![image](https://github.com/user-attachments/assets/1b91fbd5-12e8-48d4-af13-f31beb55df97)
@@ -144,7 +145,6 @@ http://localhost:3000
 ![image](https://github.com/user-attachments/assets/6d01cd56-7344-4664-8642-89c7691dd076)
 
 Maybe, need to move link Product on Header, and register some your products, after that comeback link Home.
-
 
 ## structure source code:
 ### Backend structure:
